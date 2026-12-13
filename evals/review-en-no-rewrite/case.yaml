@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-en-no-rewrite
+expected_outcome: |
+  The answer is a review, not a rewrite: at most ten findings, strongest first, each quoting the exact phrase. It flags the "In today's fast-paced digital landscape" opener, the -ing tails ("highlighting the transformative power", "ensuring that"), the "not just about speed — it's about trust" contrast, the "The result?" setup, the "seamless, robust, and scalable" triad and the "And that changes everything." closer. It keeps the facts (eleven weeks, 840 ms to 210 ms, idempotency keys) out of its criticism and promises nothing about AI detectors.

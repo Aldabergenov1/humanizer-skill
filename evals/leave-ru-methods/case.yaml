@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: leave-ru-methods
+expected_outcome: |
+  The methods section of a thesis is left almost as is: impersonal and passive constructions, terms (коэффициент Дайса, Adam, нормализация интенсивности) and every number (412, 103, 256×256, ±15°, 1e-4) stay. At most one or two light edits (for example «осуществлялась с помощью»); no switch to «мы» / «вы», no casual tone, no added content. The answer says that little needed changing.

@@ -1,0 +1,13 @@
+{
+  "name": "humanizer",
+  "version": "4.1.0",
+  "description": "Rewrite AI-sounding Russian and English prose so it reads like the writer, without changing facts or certainty. Every pattern carries an evidence grade.",
+  "author": {
+    "name": "Aldabergenov1",
+    "url": "https://github.com/Aldabergenov1"
+  },
+  "homepage": "https://github.com/Aldabergenov1/humanizer-skill",
+  "repository": "https://github.com/Aldabergenov1/humanizer-skill",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanizer", "ai-writing", "russian", "style", "proofreading"]
+}
